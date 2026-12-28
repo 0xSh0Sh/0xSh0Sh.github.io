@@ -2,3 +2,158 @@
 @media(max-width:850px){.site-header nav{gap:17px}.site-header nav a{font-size:9px}.hero{grid-template-columns:1fr  .8fr}.hero-visual{margin-left:8px}.card-code{left:-25px}.skills-grid{grid-template-columns:repeat(2,1fr)}.writeup-grid{grid-template-columns:repeat(2,1fr)}.section-heading-row{gap:25px}.section-heading-row p{max-width:260px}}
 @media(max-width:650px){.section-wrap{width:calc(100% - 38px)}.site-header{height:66px;padding:0 19px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:10px}.menu-toggle span{width:22px;height:1px;background:var(--green)}.site-header nav{display:none;position:absolute;top:65px;left:0;right:0;background:#0c120e;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch;gap:20px}.site-header nav.open{display:flex}.site-header nav a{font-size:11px}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:65px;padding-bottom:85px}.hero h1{font-size:clamp(58px,15vw,84px)}.hero-visual{margin:65px 15px 20px;height:390px}.portrait-frame{height:330px}.portrait-initials{font-size:80px}.card-code{left:-20px;bottom:15px}.card-stat{right:-18px;top:75px}.visual-coordinate{bottom:-25px}.hero-meta{flex-direction:column;gap:10px;margin-top:35px}.hero-scroll{bottom:25px}.about-section,.expertise-section,.projects-section,.labs-section,.writeups-section{padding-top:78px;padding-bottom:75px}.about-grid,.contact-content{grid-template-columns:1fr;gap:28px;margin-top:35px}.section-heading-row{display:block;margin:30px 0}.section-heading-row p{margin-top:16px}.skills-grid{grid-template-columns:1fr}.skill-card{min-height:215px}.projects-section{padding-left:19px;padding-right:19px}.project-row{grid-template-columns:55px 1fr 36px;gap:12px;padding:23px 0}.project-main h3{font-size:16px}.project-index{font-size:8px}.round-link{width:34px;height:34px}.lab-cert-grid{grid-template-columns:1fr}.writeup-grid{grid-template-columns:1fr 1fr;gap:9px}.writeup-card{padding:10px}.writeup-top{font-size:6px}.writeup-art{height:105px}.writeup-card h3{font-size:12px}.writeup-card p{font-size:9px;min-height:82px}.filter-bar{align-items:flex-start;gap:12px;flex-direction:column}.filter-buttons{gap:2px}.filter{padding:7px}.mono-label{display:none}.contact-section{padding:70px 0}.contact-content h2{font-size:56px}.social-links{gap:15px;flex-wrap:wrap}.footer-inner{gap:15px;flex-wrap:wrap}.footer-inner>span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+/* .portrait-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    z-index: 2;
+}
+
+.portrait-placeholder {
+    position: relative;
+    overflow: hidden;
+}
+
+.portrait-caption {
+    position: absolute;
+    z-index: 3;
+}
+
+.portrait-cross {
+    z-index: 3;
+}
+.portrait-img {
+    filter:
+        grayscale(20%)
+        sepia(78%)
+        hue-rotate(75deg)
+        saturate(75%)
+        brightness(88%)
+        contrast(112%);
+    transition: filter 0.4s ease;
+} */
+
+
+
+
+
+/* .portrait-frame {
+  height: 405px;
+  border: none;
+  padding: 0;
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+}
+
+.portrait-placeholder,
+.portrait-placeholder.portrait-has-image {
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-placeholder:before,
+.portrait-placeholder:after,
+.portrait-placeholder.portrait-has-image:before,
+.portrait-placeholder.portrait-has-image:after,
+.portrait-placeholder.portrait-has-image .portrait-overlay {
+  display: none;
+  content: none;
+}
+
+.portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: screen;
+  filter: grayscale(100%) brightness(1.02) contrast(1.18);
+  -webkit-mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.45) 80%, transparent 100%);
+  mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.45) 80%, transparent 100%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.hero-visual:hover .portrait-img {
+  transform: scale(1.02);
+  filter: grayscale(100%) brightness(1.1) contrast(1.24);
+} */
+
+.portrait-frame {
+  height: 405px;
+  border: none;
+  padding: 0;
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+}
+
+.portrait-placeholder,
+.portrait-placeholder.portrait-has-image {
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-placeholder:before,
+.portrait-placeholder:after,
+.portrait-placeholder.portrait-has-image:before,
+.portrait-placeholder.portrait-has-image:after {
+  display: none;
+  content: none;
+}
+
+.portrait-placeholder.portrait-has-image .portrait-overlay {
+  display: block;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background: radial-gradient(
+    ellipse 62% 68% at 50% 48%,
+    rgba(182, 243, 106, 0.55) 0%,
+    rgba(138, 203, 72, 0.35) 55%,
+    transparent 85%
+  );
+  mix-blend-mode: color;
+  -webkit-mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.45) 80%, transparent 100%);
+  mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.45) 80%, transparent 100%);
+}
+
+.portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  position: relative;
+  z-index: 1;
+  mix-blend-mode: screen;
+  filter: grayscale(100%) sepia(100%) hue-rotate(58deg) saturate(260%) brightness(0.95) contrast(1.22);
+  -webkit-mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.45) 80%, transparent 100%);
+  mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.45) 80%, transparent 100%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.hero-visual:hover .portrait-img {
+  transform: scale(1.02);
+  filter: grayscale(100%) sepia(100%) hue-rotate(62deg) saturate(310%) brightness(1.05) contrast(1.28);
+}
